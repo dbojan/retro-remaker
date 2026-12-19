@@ -19,7 +19,7 @@ Make it ai developer friendly. Think everything configurable using (json) config
 
 License: 
 - BSD 2 - simple, for the stuff I make.
-- OGL for  3.5 OGL SRD rules data.
+- OGL for 3.5 SRD rules data.
 
 <hr>
 
@@ -31,7 +31,7 @@ So, making classic 3.5 rpg like engine, using custom spell names, adding godot g
 
 Project restarted on 12.12.2026, with detailed dev map file first. 
 
-Using classic 3.5 OGL SRD rules this time.
+Using classic 3.5 SRD OGL rules this time.
 
 And command line gdunit tests, that take much less than 10 minute each :)
 
