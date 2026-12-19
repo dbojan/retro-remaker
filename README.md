@@ -31,7 +31,7 @@ Dev log update:
 
 So, making classic 3.5 rpg like engine, using custom spell names, adding godot gui, and testing it all at once, is too much to cover at once. Who could've guessed :D.
 
-Project restarted on 12.12.2026, with detailed dev map file first. 
+Project restarted on 30.11.2026, with detailed dev map file first. 
 
 Using classic 3.5 SRD OGL rules this time.
 
