@@ -17,6 +17,7 @@ Create modular rpg engine, first with well known rpg-like rules, then add other 
 
 Make it ai developer friendly. Think everything configurable using (json) config files, even for 'finished', shipped game. Maybe gui editor later.
 
+<hr>
 
 Dev log update:
 
@@ -26,10 +27,9 @@ So, making classic 3.5 rpg like engine, using custom spell names, adding godot g
 
 Project restarted on 12.12.2026, with detailed dev map file first. 
 
-Using classic 3.5 OGL SRD rules.
+Using classic 3.5 OGL SRD rules this time.
 
-And command line gdunit tests, that take nuch less thank 10 minute each :)
-
+And command line gdunit tests, that take much less than 10 minute each :)
 
 - current status: Tier 0 and Tier 1 complete.
 - tiers:
@@ -45,6 +45,7 @@ And command line gdunit tests, that take nuch less thank 10 minute each :)
 
 License BSD 2 - simple, like all the stuff I publish.
 
+<hr>
 
 ### 2026-11-14-11-06-50
 
@@ -55,11 +56,11 @@ last modified (local): 2026-11-14-11-06-50
 instructions: on modify, update string.
 -->
 
-# Project progress
+#### Project progress
 
 Project started (local): 2026-11-02-06-33-00
 
-## Assessment (local): 2026-11-14-11-06-50
+#### Assessment (local): 2026-11-14-11-06-50
 
 - First playable vertical slice: ~55% complete.
 - Full reusable Universal RPG Engine scope: ~30% complete.
