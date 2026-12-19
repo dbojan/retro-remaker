@@ -17,9 +17,9 @@ Create modular rpg engine, first with well known rpg-like rules, then add other 
 
 Make it ai developer friendly. Think everything configurable using (json) config files, even for 'finished', shipped game. Maybe gui editor later.
 
-License: BSD 2 - simple. 
-
-OGL for 3.5 rpg engine.
+License: 
+- BSD 2 - simple, for the stuff I make.
+- OGL for  3.5 OGL SRD rules data.
 
 <hr>
 
