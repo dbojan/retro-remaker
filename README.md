@@ -49,7 +49,7 @@ And command line gdunit tests, that take much less than 10 minute each :)
   - Tier 5. Presentation (size XL)
   - Tier 6. Polish and content (open-ended)
 
-Nothing to show yet on this iteration: mostly working non gui engine foundation, like rules, importing races, classes, etc.
+Nothing to show yet on this iteration: mostly working non gui engine features, like rules, importing races, classes, text based fight tests, etc.
 
 If someone wants to buy me an AI sub, let me know ;)
 
