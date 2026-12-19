@@ -17,6 +17,10 @@ Create modular rpg engine, first with well known rpg-like rules, then add other 
 
 Make it ai developer friendly. Think everything configurable using (json) config files, even for 'finished', shipped game. Maybe gui editor later.
 
+License: BSD 2 - simple. 
+
+OGL for 3.5 rpg engine.
+
 <hr>
 
 Dev log update:
@@ -42,8 +46,6 @@ And command line gdunit tests, that take much less than 10 minute each :)
   - Tier 4. Session and game layer (size L)
   - Tier 5. Presentation (size XL)
   - Tier 6. Polish and content (open-ended)
-
-License BSD 2 - simple, like all the stuff I publish.
 
 <hr>
 
