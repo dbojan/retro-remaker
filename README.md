@@ -51,7 +51,7 @@ And command line gdunit tests, that take much less than 10 minute each :)
 
 Nothing to show yet on this iteration: mostly working non gui engine foundation, like rules, importing races, classes, etc.
 
-If someone has AI sub they don't need, let me know ;)
+If someone wants to buy me an AI sub, let me know ;)
 
 <hr>
 
