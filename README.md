@@ -18,15 +18,35 @@ Create modular rpg engine, first with well known rpg-like rules, then add other 
 Make it ai developer friendly. Think everything configurable using (json) config files, even for 'finished', shipped game. Maybe gui editor later.
 
 
-Status:
+Dev log update:
 
-Not much to look at right now. Mostly adding basic stuff.
+### 2026-12-19-18-26-25
 
-Using codex plus subscription. Mostly terra 5.6 (6.1 is weirdly lazy), works better than 6.1 even with 256k window context
+So, making classic 3.5 rpg like engine, using custom spell names, adding godot gui, and testing it all at once, is too much to cover at once. Who could've guessed :D.
 
-Godot engine, off course.
+Project restarted on 12.12.2026, with detailed dev map file first. 
+
+Using classic 3.5 OGL SRD rules.
+
+And command line gdunit tests, that take nuch less thank 10 minute each :)
+
+
+- current status: Tier 0 and Tier 1 complete.
+- tiers:
+  - Tier 0. Foundation (size S, complete 2026-12-10)
+  - Tier 1. One creature, one fight (size M, complete 2026-12-18)
+  - Tier 2. Tactical combat (size L) - **in development.**
+    - Tier 2a. Nonmagical tactical combat
+    - Tier 2b. Timed effects and spellcasting
+  - Tier 3. Content breadth (size XL, mostly data)
+  - Tier 4. Session and game layer (size L)
+  - Tier 5. Presentation (size XL)
+  - Tier 6. Polish and content (open-ended)
 
 License BSD 2 - simple, like all the stuff I publish.
+
+
+### 2026-11-14-11-06-50
 
 progress report:
 
