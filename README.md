@@ -27,6 +27,8 @@ Dev log update:
 
 ### 2026-12-19-18-26-25
 
+#### Restart
+
 So, making classic 3.5 rpg like engine, using custom spell names, adding godot gui, and testing it all at once, is too much to cover at once. Who could've guessed :D.
 
 Project restarted on 12.12.2026, with detailed dev map file first. 
